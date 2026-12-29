@@ -16,6 +16,8 @@ document.querySelectorAll(".nav-link").forEach((link) => {
   });
 });
 
+
+
 // ===================================
 // Highlight active nav link on scroll
 // ===================================
